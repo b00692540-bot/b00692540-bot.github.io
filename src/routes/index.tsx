@@ -641,56 +641,71 @@ function Index() {
                 I build, <em>then ship</em>.
               </h2>
             </Reveal>
+            <div className="mt-12 space-y-10">
+              <Reveal delay={200}>
+                <div className="border-t border-border pt-6">
+                  <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">AI agents · Workflow automation</div>
+                  <div className="mt-3 font-serif text-2xl text-foreground">Agents that run my own work</div>
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    A multi-step agent pipeline that finds roles, scores them against my profile, writes a tailored CV for each with quality checks, and keeps a tracker up to date. Built with Claude, alongside this website: code, design and deployment.
+                  </p>
+                </div>
+              </Reveal>
+              <Reveal delay={280}>
+                <div className="border-t border-border pt-6">
+                  <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">Marriott · Operator-side tech</div>
+                  <div className="mt-3 font-serif text-2xl text-foreground">Platforms rolled out in hotels</div>
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    Business case to go-live for mobile in-room ordering, Oracle Simphony POS and food delivery platforms, buyer-side owner of payment providers, and daily use of Opera, Salesforce, Medallia and Power BI.
+                  </p>
+                </div>
+              </Reveal>
+            </div>
           </div>
-          <div className="grid gap-10 sm:grid-cols-2 lg:col-span-8">
-            <Reveal className="sm:col-span-2">
-              <div className="relative overflow-hidden rounded-2xl p-8 md:p-10" style={{ background: "linear-gradient(135deg, #242E49 0%, #181A2F 60%, #13152A 100%)", color: "#F8F4ED" }}>
-                <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full" style={{ background: "radial-gradient(circle, rgba(253,164,129,0.35) 0%, rgba(253,164,129,0) 70%)" }} />
-                <div className="relative grid items-center gap-10 md:grid-cols-[1fr_auto]">
-                  <div>
-                    <div className="text-[11px] font-medium uppercase tracking-[0.18em]" style={{ color: "#FDA481" }}>iPhone app · Live on the App Store</div>
-                    <img src="/zuno-wordmark.webp" alt="Zuno" loading="lazy" className="mt-6 h-16 w-auto md:h-20" />
-                    <div className="mt-5 font-serif text-2xl md:text-3xl">Learn Chinese HSK 3.0, <em>through real conversations</em>.</div>
-                    <p className="mt-4 max-w-md text-sm leading-relaxed" style={{ color: "rgba(248,244,237,0.74)" }}>
-                      A free iPhone app I designed, built and shipped with AI coding tools. Learn each word on a flashcard, then use it straight away in a short real-life conversation, spoken by four recorded voices. English or French, cloud sync, no ads.
-                    </p>
-                    <div className="mt-6 flex flex-wrap gap-2">
-                      {["10,057 words", "1,000+ conversations", "471 missions", "HSK 1-9"].map((t) => (
-                        <span key={t} className="rounded-full px-3 py-1 text-[11px] font-medium" style={{ background: "rgba(253,164,129,0.14)", color: "#FDA481", border: "1px solid rgba(253,164,129,0.35)" }}>{t}</span>
-                      ))}
-                    </div>
-                    <div className="mt-8 flex flex-wrap items-center gap-6">
-                      <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.16em] transition-transform duration-300 hover:-translate-y-0.5" style={{ background: "#FDA481", color: "#181A2F" }}>
-                        Download on the App Store <span aria-hidden>↗</span>
-                      </a>
-                      <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="pb-1 text-[12px] font-medium uppercase tracking-[0.22em] transition-opacity hover:opacity-75" style={{ color: "#F8F4ED", borderBottom: "1px solid rgba(248,244,237,0.4)" }}>
-                        zunolanguages.com <span aria-hidden>↗</span>
-                      </a>
-                    </div>
-                  </div>
-                  <img src="/zuno-screen.webp" alt="Zuno app, Translate screen" loading="lazy" className="mx-auto w-44 rounded-[28px] md:w-52" style={{ border: "6px solid #37415C", boxShadow: "0 30px 60px rgba(0,0,0,0.45)", transform: "rotate(3deg)" }} />
+          <Reveal delay={160} className="lg:col-span-8">
+            <article className="border-t border-border pt-6">
+              <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">Product case study · 2026</div>
+              <div className="mt-5 flex items-center gap-4">
+                <img src="/zuno-icon.png" alt="Zuno app icon" loading="lazy" className="h-14 w-14 rounded-[14px] border border-border" />
+                <div>
+                  <div className="font-serif text-4xl text-foreground leading-none">Zuno</div>
+                  <div className="mt-1 text-sm text-muted-foreground">Learn Chinese HSK 3.0 · iPhone</div>
                 </div>
               </div>
-            </Reveal>
-            <Reveal delay={80}>
-              <div className="border-t border-border pt-6">
-                <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">AI agents · Workflow automation</div>
-                <div className="mt-3 font-serif text-2xl text-foreground">Agents that run my own work</div>
-                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                  A multi-step agent pipeline that finds roles, scores them against my profile, writes a tailored CV for each with quality checks, and keeps a tracker up to date. Built with Claude, alongside this website: code, design and deployment.
-                </p>
+              <div className="mt-10 grid gap-12 md:grid-cols-[1fr_auto]">
+                <div>
+                  <p className="max-w-xl text-muted-foreground leading-relaxed">
+                    I was learning Mandarin and wanted an app that teaches the language the way it is spoken: each word on a flashcard first, then used straight away in a short real-life conversation. So I built it.
+                  </p>
+                  <dl className="mt-8 grid grid-cols-[88px_1fr] gap-x-6 gap-y-4 border-t border-border pt-6 text-sm">
+                    <dt className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent pt-0.5">Role</dt>
+                    <dd className="text-foreground">Solo maker: product, content, design and build, using AI coding tools.</dd>
+                    <dt className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent pt-0.5">Built</dt>
+                    <dd className="text-foreground">Native iPhone app with accounts and cloud sync, four recorded voices, and HSK 4 to 9 as downloadable packs.</dd>
+                    <dt className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent pt-0.5">Status</dt>
+                    <dd className="text-foreground">Live on the App Store. Free, no ads, in English and French.</dd>
+                  </dl>
+                  <div className="mt-10 grid grid-cols-2 gap-8 sm:grid-cols-4">
+                    {[["10,057", "Words"], ["1,000+", "Conversations"], ["471", "Missions"], ["9", "HSK levels"]].map(([n, l]) => (
+                      <div key={l}>
+                        <div className="font-serif text-4xl font-light text-foreground">{n}</div>
+                        <div className="mt-2 text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">{l}</div>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-10 flex flex-wrap gap-8">
+                    <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
+                      View on the App Store <span aria-hidden>↗</span>
+                    </a>
+                    <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
+                      zunolanguages.com <span aria-hidden>↗</span>
+                    </a>
+                  </div>
+                </div>
+                <img src="/zuno-screen.webp" alt="Zuno, Translate screen" loading="lazy" className="mx-auto w-48 rounded-[26px] border border-border shadow-[0_20px_50px_rgba(0,0,0,0.12)] md:w-52" />
               </div>
-            </Reveal>
-            <Reveal delay={160}>
-              <div className="border-t border-border pt-6">
-                <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">Marriott · Operator-side tech</div>
-                <div className="mt-3 font-serif text-2xl text-foreground">Platforms rolled out in hotels</div>
-                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                  Business case to go-live for mobile in-room ordering, Oracle Simphony POS and food delivery platforms, buyer-side owner of payment providers, and daily use of Opera, Salesforce, Medallia and Power BI.
-                </p>
-              </div>
-            </Reveal>
-          </div>
+            </article>
+          </Reveal>
         </div>
       </section>
 
