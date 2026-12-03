@@ -7,6 +7,8 @@ const KEYWORDS = [
   "US · EMEA · APAC",
   "Luxury Hospitality",
   "Business Development",
+  "Program Management",
+  "Hospitality Tech",
   "Project Management",
   "AI-Native Builder",
 ];

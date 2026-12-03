@@ -134,7 +134,7 @@ function RootComponent() {
           "@context": "https://schema.org",
           "@type": "Person",
           "name": "Christopher Biguet",
-          "jobTitle": "Business Development & Commercial Strategy Consultant",
+          "jobTitle": "Strategic Project & Program Manager",
           "url": "https://christopherbiguet.com",
           "image": "https://christopherbiguet.com/og-image.jpg",
           "sameAs": ["https://linkedin.com/in/christopher-biguet"],
@@ -142,7 +142,7 @@ function RootComponent() {
           "address": { "@type": "PostalAddress", "addressCountry": "SG", "addressLocality": "Singapore" },
           "knowsAbout": [
             "Business Development", "Commercial Strategy", "Go-to-Market Strategy",
-            "Project Management", "Digital Transformation", "Luxury Hospitality", "P&L Leadership"
+            "Project Management", "Program Management", "Product Management", "Hospitality Technology", "AI Agents", "Digital Transformation", "Luxury Hospitality", "P&L Leadership"
           ],
           "alumniOf": [
             { "@type": "CollegeOrUniversity", "name": "ESSEC Business School" },

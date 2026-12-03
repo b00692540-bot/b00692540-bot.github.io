@@ -14,7 +14,7 @@ const stats = [
   { n: "10", label: "Years", desc: "Building and scaling multi-market businesses across the US, EMEA and APAC." },
   { n: "$5M", label: "Concept Launch", desc: "Brand positioning, pricing strategy and full market entry from inception." },
   { n: "50+", label: "Team Members", desc: "Recruited, led and grown from zero for new openings and complex projects." },
-  { n: "6+", label: "Countries", desc: "United States · UAE · France · Belgium · United Kingdom · Singapore." },
+  { n: "1", label: "App Live", desc: "Zuno, an iPhone app for learning Mandarin, designed, built and shipped to the App Store." },
 ];
 
 const education = [
@@ -26,7 +26,7 @@ const education = [
   {
     degree: "Bachelor’s Degree in Hospitality Management",
     school: "École de Savignac · Stratford-upon-Avon University",
-    detail: "Dual degree — France & United Kingdom.",
+    detail: "Dual degree, France and United Kingdom.",
   },
 ];
 
@@ -46,7 +46,7 @@ const pressCards: AppleCardData[] = [
     href: "https://www.linkedin.com/posts/essecgmba-innovation-pedagogicalinnovation-ugcPost-7417134795131953152-qScn",
     content: (
       <p>
-        Selected as part of the ESSEC Global MBA programme to lead a consultancy mission for UNCTAD — the United Nations Conference on Trade and Development. Presented a comprehensive fundraising strategy and financial roadmap, earning recognition for commercial rigour and cross-functional leadership at the highest international level.
+        Selected through the ESSEC Global MBA to lead a consultancy mission for UNCTAD, the United Nations Conference on Trade and Development, and presented a fundraising strategy and financial roadmap to the client team.
       </p>
     ),
   },
@@ -57,7 +57,7 @@ const pressCards: AppleCardData[] = [
     href: "https://www.forbes.com/sites/alywalansky/2023/12/06/angelo-sosas-kembara-is-a-love-letter-to-his-asian-travels/",
     content: (
       <p>
-        Forbes covered the launch of Kembara, JW Marriott Desert Ridge's flagship dining concept — a love letter to Asian culinary heritage conceived by Chef Angelo Sosa. Christopher led the full commercial launch: brand positioning, pricing architecture, and market entry strategy from inception to opening night, including a $5M concept build.
+        Forbes covered the launch of Kembara, JW Marriott Desert Ridge's flagship dining concept, a love letter to Asian culinary heritage conceived by Chef Angelo Sosa. Christopher led the full commercial launch: brand positioning, pricing architecture, and market entry strategy from inception to opening night, including a $5M concept build.
       </p>
     ),
   },
@@ -68,7 +68,7 @@ const pressCards: AppleCardData[] = [
     href: "https://www.justluxe.com/travel/hotels/tradition-plays-key-role-in-service-and-style-at-the-st-regis-washington-dc-38134/",
     content: (
       <p>
-        JustLuxe recognised The St. Regis Washington DC for its signature blend of tradition and impeccable service — a property where Christopher designed pricing strategy and commercial controls for a $2.5M budgeted beverage revenue stream, setting the benchmark for the brand's East Coast presence.
+        JustLuxe recognised The St. Regis Washington DC for its signature blend of tradition and impeccable service, a property where Christopher designed pricing strategy and commercial controls for a $2.5M budgeted beverage revenue stream, setting the benchmark for the brand's East Coast presence.
       </p>
     ),
   },
@@ -101,7 +101,7 @@ const pressCards: AppleCardData[] = [
     href: "https://www.instagram.com/p/C4_Qh4eOF-y/",
     content: (
       <p>
-        A behind-the-scenes look at Kembara's concept and operations — from the brand philosophy and interior design to floor-level execution and team culture. A window into the commercial and creative decisions that shaped one of Marriott's most distinctive F&B launches.
+        A behind-the-scenes look at Kembara's concept and operations, from the brand philosophy and interior design to floor-level execution and team culture. A window into the commercial and creative decisions that shaped one of Marriott's most distinctive F&B launches.
       </p>
     ),
   },
@@ -112,7 +112,7 @@ const pressCards: AppleCardData[] = [
     href: "https://worlditineraries.co/2019/09/18/the-st-regis-washington-lavish-historic-and-neighbouring-the-white-house/",
     content: (
       <p>
-        World Itineraries featured The St. Regis Washington DC as one of America's most storied luxury addresses — lavish, historic, and steps from the White House. Christopher managed commercial and beverage operations during a tenure that cemented his reputation for luxury service standards and strategic revenue management.
+        World Itineraries featured The St. Regis Washington DC as one of America's most storied luxury addresses, lavish, historic, and steps from the White House. Christopher managed commercial and beverage operations during a tenure that grounded him in luxury service standards and beverage commercial controls.
       </p>
     ),
   },
@@ -121,7 +121,7 @@ const pressCards: AppleCardData[] = [
 const expertise = [
   {
     Icon: MapPin,
-    title: "Regional Program Leadership",
+    title: "Strategic Programs",
     desc: "Multi-property rollouts, task forces and standards across markets",
   },
   {
@@ -151,25 +151,25 @@ const experience = [
   {
     company: "JW Marriott Desert Ridge",
     role: "Senior Manager · Marriott International",
-    years: "2023–2025",
-    impact: "Directed $5M Kembara concept launch — brand positioning, pricing strategy and full market entry",
+    years: "2023-2025",
+    impact: "Directed $5M Kembara concept launch, brand positioning, pricing strategy and full market entry",
   },
   {
     company: "Aloft & Element Me'aisam, Dubai",
     role: "Senior Manager · Head of F&B, Acting Director · Marriott International",
-    years: "2021–2023",
-    impact: "Acquired Fortune 500 corporate partners; drove 20% event revenue growth through outbound strategy",
+    years: "2021-2023",
+    impact: "Head of F&B for two properties: presented P&L strategy to C-level leadership and delivered 5% cost savings",
   },
   {
     company: "Le Méridien Nice",
     role: "Manager · Contract Mission · Marriott International",
     years: "2021",
-    impact: "Diagnosed, restructured and relaunched F&B operations post-shutdown in under 90 days",
+    impact: "Diagnosed and relaunched F&B operations after the COVID shutdown, hiring staff and setting SOPs",
   },
   {
     company: "The St. Regis Washington DC",
     role: "Manager · Marriott International",
-    years: "2018–2020",
+    years: "2018-2020",
     impact: "Designed pricing strategy and commercial controls for a $2.5M budgeted beverage revenue stream",
   },
 ];
@@ -187,6 +187,7 @@ const practices = [
   { tag: "Launches", title: "Concept launches", body: "From business case to opening night: vendors, OS&E, capex, recruitment and the first P&L.", no: "02", bg: "#EDE3D1" },
   { tag: "Commercial", title: "Commercial strategy", body: "Pricing, revenue growth, events and go-to-market, backed by the financial model.", no: "03", bg: "#EBD3C6" },
   { tag: "Operations", title: "Multi-property operations", body: "P&L, KPIs, brand standards and guest satisfaction across properties and outlets.", no: "04", bg: "#DEDDD6" },
+  { tag: "Build", title: "AI & hospitality tech", body: "Business case to shipped product: platform rollouts, custom AI agents and a live App Store app.", no: "05", bg: "#D9DEE6" },
 ];
 
 const certs = [
@@ -199,6 +200,7 @@ const certs = [
   { name: "STR Hotel Industry Analytics", issuer: "AHLEI / STR", img: "/STR_Certification.webp" },
   { name: "CRM & CXM Platforms", issuer: "Salesforce · Medallia" },
   { name: "Sales Software", issuer: "HubSpot", img: "/Hubspot_Certification.webp" },
+  { name: "Project Management", issuer: "Google" },
 ];
 
 function ExpertiseStrip() {
@@ -513,7 +515,7 @@ function Index() {
 
       {/* Hero */}
       <section className="relative flex min-h-[90vh] flex-col justify-end overflow-hidden px-6 pb-20 pt-40 md:px-12 md:pb-28 md:pt-52">
-        {/* Hero photo — mobile: full background with bottom gradient */}
+        {/* Hero photo, mobile: full background with bottom gradient */}
         <div className="pointer-events-none absolute inset-0 lg:hidden">
           <img
             src="/Christopher_hero.webp"
@@ -524,7 +526,7 @@ function Index() {
           <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-background/50 to-background" />
         </div>
 
-        {/* Hero photo — right side, desktop only */}
+        {/* Hero photo, right side, desktop only */}
         <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[45%] lg:block">
           <img
             src="/Christopher_hero.webp"
@@ -537,7 +539,7 @@ function Index() {
 
         <div className="relative mx-auto w-full max-w-[1200px]">
           <Reveal>
-            <span className="eyebrow">I build the commercial engine. Then I scale it.</span>
+            <span className="eyebrow">Operator who builds: concepts, rollouts and products.</span>
           </Reveal>
           <Reveal delay={80}>
             <h1 className="display mt-6 text-foreground" style={{ fontSize: "clamp(60px, 9vw, 128px)" }}>
@@ -546,7 +548,7 @@ function Index() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-8 max-w-md text-muted-foreground">
-              Regional programs. Commercial leadership. Multi-property operations from concept to P&amp;L across the US, EMEA &amp; APAC.
+              Strategic projects and programs across hospitality and hospitality tech: concept launches, multi-property rollouts and digital products, from business case to P&amp;L, across the US, EMEA &amp; APAC.
             </p>
           </Reveal>
           <Reveal delay={320}>
@@ -572,7 +574,7 @@ function Index() {
       {/* Expertise strip */}
       <ExpertiseStrip />
 
-      {/* Singapore Marina — parallax */}
+      {/* Singapore Marina, parallax */}
       <ParallaxImage src="/Singapore_Marina.webp" alt="Singapore Marina Bay" />
 
       {/* Keyword marquee */}
@@ -592,13 +594,12 @@ function Index() {
             </Reveal>
             <Reveal delay={240}>
               <p className="mt-8 max-w-lg text-muted-foreground leading-relaxed">
-                8+ years with Marriott International and independent groups across the US, EMEA and APAC: launching concepts from zero, owning multi-property P&amp;L, leading teams of 50+ and deploying across borders to stabilize operations. In October 2026 I completed an MBA at ESSEC in Singapore, including a go-to-market project for a Singapore FinTech startup. I now bring operating depth and commercial strategy to regional roles.
+                8+ years with Marriott International and independent groups across the US, EMEA and APAC: launching concepts from zero, owning multi-property P&amp;L, leading teams of 50+ and deploying across borders to stabilize operations. In October 2026 I completed an MBA at ESSEC in Singapore, including a go-to-market project for a Singapore FinTech startup. I now lead strategic projects and programs, in a hotel group, at property level or in a hospitality-tech startup.
               </p>
             </Reveal>
             <Reveal delay={300}>
               <p className="mt-6 max-w-lg text-sm text-muted-foreground/80 leading-relaxed">
-                AI-native by practice: this site — code, design and deployment — plus custom AI agents
-                and automation tools are my own end-to-end builds.
+                AI-native by practice: I built and shipped Zuno to the App Store, plus this site and the AI agents that run my own workflows.
               </p>
             </Reveal>
             <Reveal delay={320}>
@@ -624,6 +625,59 @@ function Index() {
                 </div>
               </Reveal>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* AI & Products */}
+      <section id="ai" className="border-t border-border px-6 py-28 md:px-12 md:py-36">
+        <div className="mx-auto max-w-[1200px] lg:grid lg:grid-cols-12 lg:gap-16">
+          <div className="mb-16 lg:col-span-4 lg:mb-0">
+            <Reveal>
+              <SectionLabel>AI &amp; Products</SectionLabel>
+            </Reveal>
+            <Reveal delay={120}>
+              <h2 className="display text-foreground" style={{ fontSize: "clamp(36px, 4vw, 56px)" }}>
+                I build, <em>then ship</em>.
+              </h2>
+            </Reveal>
+          </div>
+          <div className="grid gap-10 sm:grid-cols-2 lg:col-span-8">
+            <Reveal>
+              <div className="border-t border-border pt-6">
+                <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">iPhone app · Live on the App Store</div>
+                <div className="mt-3 font-serif text-2xl text-foreground">Zuno: Learn Chinese HSK 3.0</div>
+                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                  A free iPhone app I designed, built and shipped with AI coding tools. It teaches Mandarin through real conversations: 10,057 HSK 3.0 words, 1,000+ conversations, 471 branching missions, four recorded voices, English or French, with cloud sync. Free, no ads.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-6">
+                  <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
+                    App Store <span aria-hidden>↗</span>
+                  </a>
+                  <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
+                    zunolanguages.com <span aria-hidden>↗</span>
+                  </a>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={80}>
+              <div className="border-t border-border pt-6">
+                <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">AI agents · Workflow automation</div>
+                <div className="mt-3 font-serif text-2xl text-foreground">Agents that run my own work</div>
+                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                  A multi-step agent pipeline that finds roles, scores them against my profile, writes a tailored CV for each with quality checks, and keeps a tracker up to date. Built with Claude, alongside this website: code, design and deployment.
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delay={160}>
+              <div className="border-t border-border pt-6">
+                <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">Marriott · Operator-side tech</div>
+                <div className="mt-3 font-serif text-2xl text-foreground">Platforms rolled out in hotels</div>
+                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                  Business case to go-live for mobile in-room ordering, Oracle Simphony POS and food delivery platforms, buyer-side owner of payment providers, and daily use of Opera, Salesforce, Medallia and Power BI.
+                </p>
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -688,13 +742,13 @@ function Index() {
               </Reveal>
               <Reveal delay={120}>
                 <h2 className="display text-foreground" style={{ fontSize: "clamp(36px, 4vw, 56px)" }}>
-                  Four practices, <em>one vision</em>.
+                  Five practices, <em>one vision</em>.
                 </h2>
               </Reveal>
             </div>
             <Reveal delay={200}>
               <p className="max-w-sm text-sm text-muted-foreground">
-                What I bring to a regional team, built across six cities and three continents.
+                What I bring to a team, built across six cities and three continents.
               </p>
             </Reveal>
           </div>
@@ -803,7 +857,7 @@ function Index() {
                   onClick={() => c.img && setActivePdf(c.img)}
                   className={`group relative border border-border p-6 text-left transition-all duration-300 ${c.img ? "cursor-pointer hover:border-accent hover:shadow-md" : ""}`}
                 >
-                  {/* + badge — invites click to enlarge */}
+                  {/* + badge, invites click to enlarge */}
                   {c.img && (
                     <div className="absolute top-3 right-3 flex h-6 w-6 items-center justify-center rounded-full bg-foreground text-background text-sm font-light leading-none select-none">
                       +
@@ -863,7 +917,7 @@ function Index() {
         </div>
       </section>
 
-      {/* Group Regis — full-width transition */}
+      {/* Group Regis, full-width transition */}
       <div className="relative h-[60vh] min-h-[400px] w-full overflow-hidden md:h-[75vh]">
         <img
           src="/Group_Regis.webp"
@@ -891,7 +945,7 @@ function Index() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-6 text-muted-foreground">
-              Open to Senior Manager and Director roles with regional scope in hospitality and related industries.
+              Open to strategic project and program, business development, product and operations leadership roles in hospitality and hospitality tech.
             </p>
           </Reveal>
           <div className="mt-12 flex flex-col items-center justify-center gap-6 sm:flex-row">
@@ -921,7 +975,7 @@ function Index() {
           </div>
           <Reveal delay={480}>
             <p className="mt-10 text-[11px] uppercase tracking-[0.16em] text-muted-foreground/60">
-              Based in Singapore &nbsp;·&nbsp; Open to Singapore, Hong Kong, Shanghai &amp; APAC
+              Based in Singapore &nbsp;·&nbsp; EU citizen &nbsp;·&nbsp; Open to relocation worldwide and remote &nbsp;·&nbsp; English, French, basic Chinese
             </p>
           </Reveal>
         </div>
