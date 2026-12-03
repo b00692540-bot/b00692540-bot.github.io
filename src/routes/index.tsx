@@ -643,20 +643,32 @@ function Index() {
             </Reveal>
           </div>
           <div className="grid gap-10 sm:grid-cols-2 lg:col-span-8">
-            <Reveal>
-              <div className="border-t border-border pt-6">
-                <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">iPhone app · Live on the App Store</div>
-                <div className="mt-3 font-serif text-2xl text-foreground">Zuno: Learn Chinese HSK 3.0</div>
-                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                  A free iPhone app I designed, built and shipped with AI coding tools. It teaches Mandarin through real conversations: 10,057 HSK 3.0 words, 1,000+ conversations, 471 branching missions, four recorded voices, English or French, with cloud sync. Free, no ads.
-                </p>
-                <div className="mt-5 flex flex-wrap gap-6">
-                  <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
-                    App Store <span aria-hidden>↗</span>
-                  </a>
-                  <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
-                    zunolanguages.com <span aria-hidden>↗</span>
-                  </a>
+            <Reveal className="sm:col-span-2">
+              <div className="relative overflow-hidden rounded-2xl p-8 md:p-10" style={{ background: "linear-gradient(135deg, #242E49 0%, #181A2F 60%, #13152A 100%)", color: "#F8F4ED" }}>
+                <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full" style={{ background: "radial-gradient(circle, rgba(253,164,129,0.35) 0%, rgba(253,164,129,0) 70%)" }} />
+                <div className="relative grid items-center gap-10 md:grid-cols-[1fr_auto]">
+                  <div>
+                    <div className="text-[11px] font-medium uppercase tracking-[0.18em]" style={{ color: "#FDA481" }}>iPhone app · Live on the App Store</div>
+                    <img src="/zuno-wordmark.webp" alt="Zuno" loading="lazy" className="mt-6 h-16 w-auto md:h-20" />
+                    <div className="mt-5 font-serif text-2xl md:text-3xl">Learn Chinese HSK 3.0, <em>through real conversations</em>.</div>
+                    <p className="mt-4 max-w-md text-sm leading-relaxed" style={{ color: "rgba(248,244,237,0.74)" }}>
+                      A free iPhone app I designed, built and shipped with AI coding tools. Learn each word on a flashcard, then use it straight away in a short real-life conversation, spoken by four recorded voices. English or French, cloud sync, no ads.
+                    </p>
+                    <div className="mt-6 flex flex-wrap gap-2">
+                      {["10,057 words", "1,000+ conversations", "471 missions", "HSK 1-9"].map((t) => (
+                        <span key={t} className="rounded-full px-3 py-1 text-[11px] font-medium" style={{ background: "rgba(253,164,129,0.14)", color: "#FDA481", border: "1px solid rgba(253,164,129,0.35)" }}>{t}</span>
+                      ))}
+                    </div>
+                    <div className="mt-8 flex flex-wrap items-center gap-6">
+                      <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.16em] transition-transform duration-300 hover:-translate-y-0.5" style={{ background: "#FDA481", color: "#181A2F" }}>
+                        Download on the App Store <span aria-hidden>↗</span>
+                      </a>
+                      <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="pb-1 text-[12px] font-medium uppercase tracking-[0.22em] transition-opacity hover:opacity-75" style={{ color: "#F8F4ED", borderBottom: "1px solid rgba(248,244,237,0.4)" }}>
+                        zunolanguages.com <span aria-hidden>↗</span>
+                      </a>
+                    </div>
+                  </div>
+                  <img src="/zuno-screen.webp" alt="Zuno app, Translate screen" loading="lazy" className="mx-auto w-44 rounded-[28px] md:w-52" style={{ border: "6px solid #37415C", boxShadow: "0 30px 60px rgba(0,0,0,0.45)", transform: "rotate(3deg)" }} />
                 </div>
               </div>
             </Reveal>
