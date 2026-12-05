@@ -703,7 +703,7 @@ function Index() {
                   </div>
                 </div>
                 <div className="phone-3d mx-auto md:mr-6">
-                  <img src="/zuno-phone.webp" alt="Zuno on iPhone, Translate screen" loading="lazy" className="phone-3d__img" />
+                  <img src="/zuno-iphone.webp" alt="Zuno on iPhone, Translate screen" loading="lazy" className="phone-3d__img" />
                   <div className="phone-3d__floor" aria-hidden />
                 </div>
               </div>
