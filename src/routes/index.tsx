@@ -2,7 +2,6 @@ import { useState, useEffect, useRef } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { Nav } from "@/components/editorial/Nav";
 import { Reveal } from "@/components/editorial/Reveal";
-import { Marquee } from "@/components/editorial/Marquee";
 import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Handshake, Workflow, TrendingUp } from "lucide-react";
 
@@ -172,14 +171,6 @@ const experience = [
     years: "2018-2020",
     impact: "Designed pricing strategy and commercial controls for a $2.5M budgeted beverage revenue stream",
   },
-];
-
-const programs = [
-  { tag: "JW Marriott Desert Ridge · USA", title: "Kembara $5M Concept Launch", desc: "Celebrity-chef restaurant delivered end to end in 3-4 months: vendors, OS&E, capex and commissioning, reporting to ownership. $300K/month average revenue." },
-  { tag: "Marriott International · USA", title: "Coronado Task Force", desc: "Ran Marriott Coronado F&B for 3 months while keeping JW budget, scheduling and P&L ownership." },
-  { tag: "Aloft & Element · Dubai", title: "Two-Property Standards & Loyalty", desc: "Built operating standards, onboarding, KPIs and system audits across two properties; team won the brand loyalty enrollment challenge two years running." },
-  { tag: "Aloft & Element · Dubai", title: "Mobile Ordering Rollout", desc: "Built the ROI case, secured approval and led the rollout of mobile in-room dining with POS restructuring across 3 outlets, lifting order volume by 30%." },
-  { tag: "Marriott International · Europe", title: "Europe Task Force", desc: "Deployed to a dual-property sister hotel to stabilize F&B operations during an executive transition." },
 ];
 
 const practices = [
@@ -577,9 +568,6 @@ function Index() {
       {/* Singapore Marina, parallax */}
       <ParallaxImage src="/Singapore_Marina.webp" alt="Singapore Marina Bay" />
 
-      {/* Keyword marquee */}
-      <Marquee />
-
       {/* About */}
       <section id="about" className="border-t border-border px-6 py-28 md:px-12 md:py-36">
         <div className="mx-auto max-w-[1200px] lg:grid lg:grid-cols-12 lg:gap-16">
@@ -685,19 +673,24 @@ function Index() {
                     <dt className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent pt-0.5">Status</dt>
                     <dd className="text-foreground">Live on the App Store. Free, no ads, in English and French.</dd>
                   </dl>
-                  <div className="mt-10 grid grid-cols-2 gap-8 sm:grid-cols-4">
+                  <div className="mt-10 flex flex-wrap gap-2.5">
                     {[["10,057", "Words"], ["1,000+", "Conversations"], ["471", "Missions"], ["9", "HSK levels"]].map(([n, l]) => (
-                      <div key={l}>
-                        <div className="font-serif text-4xl font-light text-foreground">{n}</div>
-                        <div className="mt-2 text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">{l}</div>
+                      <div key={l} className="inline-flex items-baseline gap-2.5 rounded-full border border-border bg-foreground/[0.04] px-5 py-2.5">
+                        <span className="font-serif text-[28px] font-semibold leading-none text-foreground">{n}</span>
+                        <span className="text-[10px] font-medium uppercase tracking-[0.16em] text-muted-foreground">{l}</span>
                       </div>
                     ))}
                   </div>
-                  <div className="mt-10 flex flex-wrap gap-8">
-                    <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
-                      View on the App Store <span aria-hidden>↗</span>
+                  <div className="mt-8 flex flex-wrap items-center gap-3">
+                    <a href="https://apps.apple.com/app/id6823607267" target="_blank" rel="noreferrer" aria-label="Download on the App Store" className="inline-flex h-14 items-center gap-3 rounded-full bg-black pl-5 pr-7 text-white shadow-[0_8px_24px_rgba(0,0,0,0.18)] transition-transform duration-300 hover:-translate-y-0.5">
+                      <svg aria-hidden viewBox="0 0 384 512" className="h-6 w-6 fill-current"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                      <span className="flex flex-col leading-none">
+                        <span className="text-[11px] font-normal tracking-normal">Download on the</span>
+                        <span className="mt-1 text-[20px] font-semibold tracking-[-0.01em]">App Store</span>
+                      </span>
                     </a>
-                    <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-b border-foreground pb-1 text-[12px] font-medium uppercase tracking-[0.22em] text-foreground transition-all duration-300 hover:gap-4 hover:text-accent hover:border-accent">
+                    <a href="https://zunolanguages.com" target="_blank" rel="noreferrer" className="inline-flex h-14 items-center gap-2.5 rounded-full border border-foreground/80 px-7 text-[15px] font-medium text-foreground transition-colors duration-300 hover:bg-foreground hover:text-background">
+                      <svg aria-hidden viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
                       zunolanguages.com <span aria-hidden>↗</span>
                     </a>
                   </div>
@@ -733,28 +726,6 @@ function Index() {
                 </Reveal>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Programs & Projects */}
-      <section id="programs" className="border-t border-border px-6 py-28 md:px-12 md:py-36">
-        <div className="mx-auto max-w-[1200px] lg:grid lg:grid-cols-12 lg:gap-16">
-          <div className="mb-16 lg:col-span-4 lg:mb-0">
-            <Reveal>
-              <SectionLabel>Programs &amp; Projects</SectionLabel>
-            </Reveal>
-          </div>
-          <div className="grid gap-10 sm:grid-cols-2 lg:col-span-8">
-            {programs.map((pr, i) => (
-              <Reveal key={pr.title} delay={i * 80}>
-                <div className="border-t border-border pt-6">
-                  <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">{pr.tag}</div>
-                  <div className="mt-3 font-serif text-2xl text-foreground">{pr.title}</div>
-                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{pr.desc}</p>
-                </div>
-              </Reveal>
-            ))}
           </div>
         </div>
       </section>

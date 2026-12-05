@@ -4,11 +4,8 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#ai", label: "AI & Products" },
   { href: "#experience", label: "Experience" },
-  { href: "#programs", label: "Programs" },
   { href: "#practice", label: "Practice" },
-  { href: "#education", label: "Education" },
   { href: "#featured", label: "Featured In" },
-  { href: "#certifications", label: "Credentials" },
   { href: "#contact", label: "Contact" },
 ];
 
