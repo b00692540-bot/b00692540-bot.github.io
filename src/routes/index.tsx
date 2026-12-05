@@ -695,7 +695,12 @@ function Index() {
                     </a>
                   </div>
                 </div>
-                <img src="/zuno-screen.webp" alt="Zuno, Translate screen" loading="lazy" className="mx-auto w-48 rounded-[26px] border border-border shadow-[0_20px_50px_rgba(0,0,0,0.12)] md:w-52" />
+                <div className="mx-auto flex w-48 flex-col gap-4 md:w-52">
+                  <div className="rounded-[22px] px-5 py-4 shadow-[0_12px_30px_rgba(0,0,0,0.10)]" style={{ background: "#161827" }}>
+                    <img src="/zuno-wordmark.webp" alt="Zuno logo" loading="lazy" className="w-full" />
+                  </div>
+                  <img src="/zuno-screen.webp" alt="Zuno, Translate screen" loading="lazy" className="w-full rounded-[26px] border border-border shadow-[0_20px_50px_rgba(0,0,0,0.12)]" />
+                </div>
               </div>
             </article>
           </Reveal>
