@@ -652,15 +652,22 @@ function Index() {
           </div>
           <Reveal delay={160} className="lg:col-span-8">
             <article className="border-t border-border pt-6">
-              <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">Product case study · 2026</div>
-              <div className="mt-5 flex items-center gap-4">
-                <img src="/zuno-icon.png" alt="Zuno app icon" loading="lazy" className="h-14 w-14 rounded-[14px] border border-border" />
+              <div className="flex flex-wrap items-start justify-between gap-6">
                 <div>
-                  <div className="font-serif text-4xl text-foreground leading-none">Zuno</div>
-                  <div className="mt-1 text-sm text-muted-foreground">Learn Chinese HSK 3.0 · iPhone</div>
+                  <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">Product case study · 2026</div>
+                  <div className="mt-5 flex items-center gap-4">
+                    <img src="/zuno-icon.png" alt="Zuno app icon" loading="lazy" className="h-14 w-14 rounded-[14px] border border-border" />
+                    <div>
+                      <div className="font-serif text-4xl text-foreground leading-none">Zuno</div>
+                      <div className="mt-1 text-sm text-muted-foreground">Learn Chinese HSK 3.0 · iPhone</div>
+                    </div>
+                  </div>
+                </div>
+                <div className="w-48 rounded-[22px] px-5 py-3.5 shadow-[0_12px_30px_rgba(0,0,0,0.10)] md:w-56" style={{ background: "#161827" }}>
+                  <img src="/zuno-wordmark.webp" alt="Zuno logo" loading="lazy" className="w-full" />
                 </div>
               </div>
-              <div className="mt-10 grid gap-12 md:grid-cols-[1fr_auto]">
+              <div className="mt-10 grid items-center gap-12 md:grid-cols-[1fr_auto]">
                 <div>
                   <p className="max-w-xl text-muted-foreground leading-relaxed">
                     I was learning Mandarin and wanted an app that teaches the language the way it is spoken: each word on a flashcard first, then used straight away in a short real-life conversation. So I built it.
@@ -695,11 +702,19 @@ function Index() {
                     </a>
                   </div>
                 </div>
-                <div className="mx-auto flex w-48 flex-col gap-4 md:w-52">
-                  <div className="rounded-[22px] px-5 py-4 shadow-[0_12px_30px_rgba(0,0,0,0.10)]" style={{ background: "#161827" }}>
-                    <img src="/zuno-wordmark.webp" alt="Zuno logo" loading="lazy" className="w-full" />
+                <div className="phone-3d mx-auto md:mr-4">
+                  <div className="phone-3d__body">
+                    <span className="phone-3d__btn phone-3d__btn--action" aria-hidden />
+                    <span className="phone-3d__btn phone-3d__btn--vol1" aria-hidden />
+                    <span className="phone-3d__btn phone-3d__btn--vol2" aria-hidden />
+                    <span className="phone-3d__btn phone-3d__btn--power" aria-hidden />
+                    <div className="phone-3d__screen">
+                      <img src="/zuno-screen.webp" alt="Zuno, Translate screen" loading="lazy" />
+                      <span className="phone-3d__island" aria-hidden />
+                      <span className="phone-3d__glare" aria-hidden />
+                    </div>
                   </div>
-                  <img src="/zuno-screen.webp" alt="Zuno, Translate screen" loading="lazy" className="w-full rounded-[26px] border border-border shadow-[0_20px_50px_rgba(0,0,0,0.12)]" />
+                  <div className="phone-3d__floor" aria-hidden />
                 </div>
               </div>
             </article>
