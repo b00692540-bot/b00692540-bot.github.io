@@ -702,17 +702,10 @@ function Index() {
                     </a>
                   </div>
                 </div>
-                <div className="phone-3d mx-auto md:mr-4">
+                <div className="phone-3d mx-auto md:mr-6">
                   <div className="phone-3d__body">
-                    <span className="phone-3d__btn phone-3d__btn--action" aria-hidden />
-                    <span className="phone-3d__btn phone-3d__btn--vol1" aria-hidden />
-                    <span className="phone-3d__btn phone-3d__btn--vol2" aria-hidden />
-                    <span className="phone-3d__btn phone-3d__btn--power" aria-hidden />
-                    <div className="phone-3d__screen">
-                      <img src="/zuno-screen.webp" alt="Zuno, Translate screen" loading="lazy" />
-                      <span className="phone-3d__island" aria-hidden />
-                      <span className="phone-3d__glare" aria-hidden />
-                    </div>
+                    <img src="/zuno-phone.webp" alt="Zuno on iPhone, Translate screen" loading="lazy" className="phone-3d__front" />
+                    <span className="phone-3d__side" aria-hidden />
                   </div>
                   <div className="phone-3d__floor" aria-hidden />
                 </div>
